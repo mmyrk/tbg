@@ -1,0 +1,28 @@
+Periood: 2026-09-21 .. 2026-12-17 (64 andmepunkti)
+
+1) Kogumuutus perioodis
+   Bitcoin eurodes:   -41.69 %
+   Bitcoin dollarites: -45.79 %
+   EUR/USD kurss:     -6.78 %
+   Vahe (USD - EUR):  -4.10 protsendipunkti
+   Kursimuutusest arvutatud USD muutus: -45.65 % (peaks tegelikuga ligikaudu ühtima)
+
+2) Päevamuutuste volatiilsus ja äärmused
+   Standardhälve EUR: 3.087 %, USD: 3.149 %
+   EUR: suurim kasv +6.83 % (2026-09-22), suurim langus -12.33 % (2026-12-07)
+   USD: suurim kasv +6.69 % (2026-09-22), suurim langus -12.26 % (2026-12-07)
+   Päevi, mil hind liikus EUR ja USD vääringus erinevas suunas: 4 / 63
+
+3) Seosed päevamuutuste vahel
+   Bitcoin EUR vs USD muutus: Pearsoni r = 0.994 (p = 3.97e-61)
+   Vahe (USD - EUR) vs EUR/USD muutus: r = 0.100, p = 0.436, regressiooni tõus = 0.10 (teoreetiliselt ~1)
+   Selgitusvõime R² = 0.010: 1.0 % hinnamuutuste vahest seletub kursimuutusega
+
+4) CoinGecko hindadest tuletatud EUR/USD vs EKP kurss
+   Keskmine absoluutne hälve: 0.225 %, suurim: 0.679 %
+   (hälve tekib, sest hinnad ja EKP kurss on fikseeritud erinevatel kellaaegadel)
+
+5) Kolm päeva suurima EUR/USD vahega hinnamuutuses
+   2026-12-11: vahe -1.11 pp, EUR/USD muutus -0.32 %
+   2026-12-17: vahe -0.82 pp, EUR/USD muutus +0.07 %
+   2026-11-09: vahe -0.71 pp, EUR/USD muutus +0.25 %
